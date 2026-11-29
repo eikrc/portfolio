@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+body { @apply bg-bg text-txt font-mono antialiased; }
+:focus-visible { outline: 2px solid #39ff88; outline-offset: 3px; }
+::selection { background: #39ff88; color: #060a08; }
+
+.type { display: inline-block; overflow: hidden; white-space: nowrap; vertical-align: bottom;
+  width: 0; border-right: 2px solid #39ff88; animation: type 1.4s steps(12) .3s forwards, blink .8s step-end infinite; }
+@keyframes type { to { width: 12ch; } }
+@keyframes blink { 50% { border-color: transparent; } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .type { animation: none; width: auto; border-color: transparent; }
+}
