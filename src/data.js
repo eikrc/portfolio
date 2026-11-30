@@ -67,5 +67,5 @@ export const experiences = [
   { org: 'Curso de Engenharia de Software', role: { pt: 'Estudante, 2º período', en: 'Student, 2nd semester' },
     period: '2026', desc: { pt: 'Projetos acadêmicos em Java, Spring Boot e React.', en: 'Academic projects in Java, Spring Boot and React.' } },
   { org: 'GitHub (eikrc)', role: { pt: 'Projetos pessoais', en: 'Personal projects' },
-    period: '2026', desc: { pt: 'Estudos práticos de desenvolvimento web e back-end.', en: 'Hands-on web and back-end studies.' } },
+    period: '2026', desc: { pt: 'Estudos práticos de desenvolvimento web e bacrk-end.', en: 'Hands-on web and back-end studies.' } },
 ]
