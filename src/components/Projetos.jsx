@@ -14,9 +14,10 @@ export default function Projetos({ t, lang }) {
             <ul className="mt-3 flex flex-wrap gap-2 text-xs">
               {p.tech.map((x) => <li key={x} className="rounded border border-line px-2 py-1 text-neon">{x}</li>)}
             </ul>
-            {p.img && (
-              <img src={p.img} alt={p.name} loading="lazy" className="mt-4 w-full rounded border border-line" />
-            )}
+            <div className="mt-4">
+              {p.img ? <img src={p.img} alt={p.name} loading="lazy" className="w-full rounded border border-line" />
+                : <div className="rounded border border-dashed border-line p-6 text-center text-sm text-dim">{t.noImg}</div>}
+            </div>
             <a href={p.repo} target="_blank" rel="noreferrer" className="mt-4 inline-flex items-center gap-2 text-neon underline underline-offset-4">
               <FaGithub aria-hidden="true" /> {t.repo}
             </a>
